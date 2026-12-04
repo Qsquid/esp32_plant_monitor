@@ -8,8 +8,8 @@ const int SENSOR_PIN = 32;
 const int LED_PIN = 13;
 const int PUMP_PIN = 27;
 
-const int DRY = 2350;        // replace with your dry-soil reading
-const int WET = 500;         // replace with your freshly-watered-soil reading
+const int DRY = 2350;        
+const int WET = 500;         
 const int THRESHOLD = 30;    // below this percentage = needs water
 
 const unsigned long PUMP_RUN_MS = 3000;    // water for 3 seconds
@@ -17,7 +17,7 @@ const unsigned long COOLDOWN_MS = 60000;   // wait 1 minute before watering agai
 
 unsigned long lastWatering = 0;
 bool hasWatered = false;
-bool alertSent = false;      // one alert per dry spell
+bool alertSent = false;      // one alert per dry instance
 
 void sendTelegram(String text) {
   if (WiFi.status() != WL_CONNECTED) return;
