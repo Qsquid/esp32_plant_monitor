@@ -55,7 +55,7 @@ void loop() {
   digitalWrite(LED_PIN, needsWater ? HIGH : LOW);
 
   if (needsWater && !alertSent) {
-    sendTelegram("Imma water the plant lmk twin :p\\nMoisture: " + String(percent) + "%");
+    sendTelegram("Plant needs water!\\nMoisture: " + String(percent) + "%");
     alertSent = true;
     }
   if (percent >= THRESHOLD + 10) {
