@@ -1,4 +1,4 @@
-const char* WIFI_SSID = "Velocity Wi-Fi";
-const char* WIFI_PASS = "usebjryd";
-const char* BOT_TOKEN = "9274129257:AAFwYWzHsbkLo0u6SQHEgdTFJjxBlarmI4c";
-const char* CHAT_ID   = "9248777940";
+const char* WIFI_SSID = "wifi name";
+const char* WIFI_PASS = "wifi password";
+const char* BOT_TOKEN = "telegram bot token";
+const char* CHAT_ID   = "telegram chat id";
